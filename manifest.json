@@ -2,7 +2,7 @@
   "name": "BarMate 调酒伴侣",
   "short_name": "BarMate",
   "description": "你的智能调酒助手 — 库存管理、配方查询、抽卡推荐",
-  "start_url": "/",
+  "start_url": "/cocktail/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#f2f2f7",
