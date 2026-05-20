@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="BarMate">
+  <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍸</text></svg>">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍸</text></svg>">
+  <link rel="manifest" href="manifest.json">
+  <title>BarMate 调酒伴侣</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <!-- 首页 -->
+    <div class="page active" id="page-home"><div id="home-content"></div></div>
+
+    <!-- 配方库 -->
+    <div class="page" id="page-recipes"><div id="recipes-content"></div></div>
+
+    <!-- 配方详情 -->
+    <div class="page" id="page-detail"></div>
+
+    <!-- 库存 -->
+    <div class="page" id="page-inventory"><div id="inventory-content"></div></div>
+
+    <!-- 拍酒瓶 -->
+    <div class="page" id="page-scan"><div id="scan-content"></div></div>
+
+    <!-- 手动添加 -->
+    <div class="page" id="page-manual"><div id="manual-content"></div></div>
+
+    <!-- 辅料 -->
+    <div class="page" id="page-mixer"><div id="mixer-content"></div></div>
+
+    <!-- 抽卡 -->
+    <div class="page" id="page-draw"><div id="draw-content"></div></div>
+
+    <!-- 酒单 -->
+    <div class="page" id="page-menus"><div id="menus-content"></div></div>
+  </div>
+
+  <!-- Tab Bar -->
+  <div id="tab-bar">
+    <button class="tab-item active" data-page="home">
+      <svg viewBox="0 0 24 24"><path d="M12 3L4 9v12h5v-7h6v7h5V9z"/></svg>
+      <span>首页</span>
+    </button>
+    <button class="tab-item" data-page="inventory">
+      <svg viewBox="0 0 24 24"><path d="M3 21V3h18v18H3zM7 7h10v2H7V7zm0 4h10v2H7v-2zm0 4h7v2H7v-2z"/></svg>
+      <span>酒柜</span>
+    </button>
+    <button class="tab-item" data-page="recipes">
+      <svg viewBox="0 0 24 24"><path d="M4 6h16v2H4V6zm0 5h16v2H4v-2zm0 5h10v2H4v-2z"/></svg>
+      <span>配方库</span>
+    </button>
+    <button class="tab-item" data-page="draw">
+      <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+      <span>抽卡</span>
+    </button>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal-bg" id="modal-bg" style="display:none">
+    <div class="modal">
+      <div id="modal-body"></div>
+      <div class="modal-ft">
+        <button class="modal-cancel" id="modal-cancel">取消</button>
+        <button class="modal-confirm" id="modal-confirm">确认调整</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
